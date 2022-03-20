@@ -8,7 +8,7 @@ This is an interdisciplinary student project. It is run by University of Maribor
 The team members are:
 Mentors: Matej Strnad and Miha Brezovnik.
 
-Students
+Students:
 * Luka Petravić
 * Rok Miklič
 * Evgenija Burger
