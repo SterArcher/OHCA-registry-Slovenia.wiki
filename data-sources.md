@@ -1,0 +1,1 @@
+Here you can find explained how we gather data.
