@@ -1,6 +1,7 @@
 Welcome to the OHCA-registry-Slovenia wiki!
 
 # What is this for?
+Data on OHCA is an important pillar to improve patient care and survival. In Slovenia data is gathered in different databases and is hardly analysed. **Our aim is to change that!** We want to create a solution that helps us (and everyone who wants) do that. We want to create a database that is compliant with Utstein 2015 protocol and is able to aggregate all of the data points we already collect. 
 
 # About the team
 This is an interdisciplinary student project. It is run by University of Maribor Faculty of medicine. Our goal is to develop an open-source software to help track and analyse OHCA.
