@@ -5,5 +5,5 @@ Here you can find explained how we gather data.
 Data in Slovenia is collected through multiple systems, IT providers and database locations. An overview of data gathered can be seen bellow. This creates an opportunity for a software to gather it all in one place and make it usable for quality assurance and research. 
 
 ![data_flow_en2](https://user-images.githubusercontent.com/42324122/159179750-65370784-fbf8-45b7-9002-d357336e8d22.png)
-23
+
 
