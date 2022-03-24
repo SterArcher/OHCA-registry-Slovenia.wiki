@@ -6,7 +6,7 @@ Data on OHCA is an important pillar to improve patient care and survival. In Slo
 # About the team
 This is an interdisciplinary student project. It is run by University of Maribor Faculty of medicine. Our goal is to develop an open-source software to help track and analyse OHCA.
 
-# The team
+## The team
 
 Mentors
 * Matej Strnad
