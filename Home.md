@@ -9,7 +9,7 @@ The team members are:
 Mentors: Matej Strnad and Miha Brezovnik.
 
 Students:
-* Luka Petravić
+* Luka Petravić (please address all correspondence to this [email](mailto:luka.petravic@student.um.si))
 * Rok Miklič
 * Evgenija Burger
 * Eva Poljanšek
