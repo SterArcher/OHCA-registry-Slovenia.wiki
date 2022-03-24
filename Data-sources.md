@@ -6,4 +6,6 @@ Data in Slovenia is collected through multiple systems, IT providers and databas
 
 ![data_flow_en2](https://user-images.githubusercontent.com/42324122/159179750-65370784-fbf8-45b7-9002-d357336e8d22.png)
 
+> Supplementary data protocol mentioned in the picture is an additional form made by our team to address missing data in Slovenian protocols. 
 
+In Slovenia we have protocols that are required by [law](http://www.pisrs.si/Pis.web/pregledPredpisa?id=PRAV11992).
