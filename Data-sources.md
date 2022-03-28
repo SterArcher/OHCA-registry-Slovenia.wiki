@@ -14,6 +14,16 @@ In Slovenia we have protocols that are required by [law](http://www.pisrs.si/Pis
 
 Population data used for the script (_vstavi ko bo narejeno_) is pulled from [Republic of Slovenia Statistical office](https://pxweb.stat.si/SiStat/en).
 
+# Lifepak15® data
+
+EMS service of Maribor uses Lifepak15® to monitor patients. The data is stored in two ways, as a .png (for ECGs) and .pco (Physio case object file). The data transfer can be achieved with [DT Express](https://americanaed.com/wp-content/uploads/Accessing-Post-Event-Data.pdf) software, which transfers the files. 
+
+Download center can be found [here](https://download.lifenetsystems.com/).
+
+Good news is that the same files also come from other Physio Control products. It is probably possible to also extract data from the same brand AEDs.
+
+What can be machine-read is yet to be determined.
+
 # List of EMS services in Slovenia
 
 | **EMS team**                         | **Is part of SiOHCA registry** |
