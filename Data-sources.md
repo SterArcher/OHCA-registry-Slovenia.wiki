@@ -12,7 +12,7 @@ In Slovenia we have protocols that are required by [law](http://www.pisrs.si/Pis
 
 # List of EMS services in Slovenia
 
-| EMS team                             | Is part of OHCA registry |
+| EMS team                             | Is part of SiOHCA registry |
 |--------------------------------------|--------------------------|
 | OZG Gorenjske                        | ❌                        |
 | RP UKCL                              | ❌                        |
