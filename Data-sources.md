@@ -16,56 +16,56 @@ Population data used for the script (_vstavi ko bo narejeno_) is pulled from [Re
 
 # List of EMS services in Slovenia
 
-| EMS team                             | Is part of SiOHCA registry |
-|--------------------------------------|--------------------------|
-| OZG Gorenjske                        | ❌                        |
-| RP UKCL                              | ❌                        |
-| ZD Ajdovščina                        | ❌                        |
-| ZD Bled                              | ❌                        |
-| ZD Brežice                           | ❌                        |
-| ZD Celje                             | ❌                        |
-| ZD Cerknica                          | ❌                        |
-| ZD Črnomelj                          | ❌                        |
-| ZD Domžale                           | ❌                        |
-| ZD Gornja Radgona                    | ❌                        |
-| ZD Hrastnik                          | ❌                        |
-| ZD Idrija                            | ❌                        |
-| ZD Ilirska Bistrica                  | ❌                        |
-| ZD Izola                             | ❌                        |
-| ZD Jesenice                          | ❌                        |
-| ZD Kamnik                            | ❌                        |
-| ZD Kočevje                           | ❌                        |
-| ZD Koper                             | ❌                        |
-| ZD Kranj                             | ❌                        |
-| ZD Krško                             | ❌                        |
-| ZD Laško                             | ❌                        |
-| ZD Lenart                            | ❌                        |
-| ZD Lendava                           | ❌                        |
-| ZD Litija                            | ❌                        |
-| ZD Ljutomer                          | ❌                        |
-| ZD Logatec                           | ❌                        |
-| ZD Maribor                           | ✅                        |
-| ZD Metlika                           | ❌                        |
-| ZD Murska Sobota                     | ❌                        |
-| ZD Nova Gorica                       | ❌                        |
-| ZD Novo mesto                        | ❌                        |
-| ZD Ormož                             | ❌                        |
-| ZD Postojna                          | ❌                        |
-| ZD Ptuj                              | ❌                        |
-| ZD Radeče                            | ❌                        |
-| ZD Ribnica                           | ❌                        |
-| ZD Šentjur                           | ❌                        |
-| ZD Sevnica                           | ❌                        |
-| ZD Sežana                            | ❌                        |
-| ZD Škofja Loka                       | ❌                        |
-| ZD Slovenska Bistrica                | ❌                        |
-| ZD Slovenske Konjice                 | ❌                        |
-| ZD Šmarje pri Jelšah                 | ❌                        |
-| ZD Tolmin                            | ❌                        |
-| ZD Trbovlje                          | ❌                        |
-| ZD Trebnje                           | ❌                        |
-| ZD Velenje                           | ❌                        |
-| ZD Zagorje                           | ❌                        |
-| ZD Žalec                             | ❌                        |
-| Zdravstveno reševalni center Koroške | ❌                        |
-| ZSDZ NAZARJE                         | ❌                        |
+|             **EMS team**             | **Is part of SiOHCA registry** |
+|:------------------------------------:|:------------------------------:|
+|             OZG Gorenjske            |                ❌               |
+|                RP UKCL               |                ❌               |
+|             ZD Ajdovščina            |                ❌               |
+|                ZD Bled               |                ❌               |
+|              ZD Brežice              |                ❌               |
+|               ZD Celje               |                ❌               |
+|              ZD Cerknica             |                ❌               |
+|              ZD Črnomelj             |                ❌               |
+|              ZD Domžale              |                ❌               |
+|           ZD Gornja Radgona          |                ❌               |
+|              ZD Hrastnik             |                ❌               |
+|               ZD Idrija              |                ❌               |
+|          ZD Ilirska Bistrica         |                ❌               |
+|               ZD Izola               |                ❌               |
+|              ZD Jesenice             |                ❌               |
+|               ZD Kamnik              |                ❌               |
+|              ZD Kočevje              |                ❌               |
+|               ZD Koper               |                ❌               |
+|               ZD Kranj               |                ❌               |
+|               ZD Krško               |                ❌               |
+|               ZD Laško               |                ❌               |
+|               ZD Lenart              |                ❌               |
+|              ZD Lendava              |                ❌               |
+|               ZD Litija              |                ❌               |
+|              ZD Ljutomer             |                ❌               |
+|              ZD Logatec              |                ❌               |
+|              ZD Maribor              |                ✅               |
+|              ZD Metlika              |                ❌               |
+|           ZD Murska Sobota           |                ❌               |
+|            ZD Nova Gorica            |                ❌               |
+|             ZD Novo mesto            |                ❌               |
+|               ZD Ormož               |                ❌               |
+|              ZD Postojna             |                ❌               |
+|                ZD Ptuj               |                ❌               |
+|               ZD Radeče              |                ❌               |
+|              ZD Ribnica              |                ❌               |
+|              ZD Šentjur              |                ❌               |
+|              ZD Sevnica              |                ❌               |
+|               ZD Sežana              |                ❌               |
+|            ZD Škofja Loka            |                ❌               |
+|         ZD Slovenska Bistrica        |                ❌               |
+|         ZD Slovenske Konjice         |                ❌               |
+|         ZD Šmarje pri Jelšah         |                ❌               |
+|               ZD Tolmin              |                ❌               |
+|              ZD Trbovlje             |                ❌               |
+|              ZD Trebnje              |                ❌               |
+|              ZD Velenje              |                ❌               |
+|              ZD Zagorje              |                ❌               |
+|               ZD Žalec               |                ❌               |
+| Zdravstveno reševalni center Koroške |                ❌               |
+|             ZSDZ NAZARJE             |                ❌               |
