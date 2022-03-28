@@ -10,6 +10,10 @@ Data in Slovenia is collected through multiple systems, IT providers and databas
 
 In Slovenia we have protocols that are required by [law](http://www.pisrs.si/Pis.web/pregledPredpisa?id=PRAV11992).
 
+# Population data
+
+Population data used for the script (_vstavi ko bo narejeno_) is pulled from [Republic of Slovenia Statistical office](https://pxweb.stat.si/SiStat/en).
+
 # List of EMS services in Slovenia
 
 | EMS team                             | Is part of SiOHCA registry |
