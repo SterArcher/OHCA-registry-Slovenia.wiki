@@ -22,6 +22,7 @@ Download center can be found [here](https://download.lifenetsystems.com/).
 
 Good news is that the same files also come from other Physio Control products. It is probably possible to also extract data from the same brand AEDs.
 
+Data is after download managed by [CODE-STAT®](https://www.strykeremergencycare.com/products/data-solutions/code-stat/) software
 What can be machine-read is yet to be determined.
 
 # List of EMS services in Slovenia
