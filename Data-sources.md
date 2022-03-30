@@ -4,7 +4,7 @@ Here you can find explained how we gather data.
 
 Data in Slovenia is collected through multiple systems, IT providers and database locations. An overview of data gathered can be seen bellow. This creates an opportunity for a software to gather it all in one place and make it usable for quality assurance and research. 
 
-![data_flow_en2](https://user-images.githubusercontent.com/42324122/159179750-65370784-fbf8-45b7-9002-d357336e8d22.png)
+![data_flow_en](https://user-images.githubusercontent.com/42324122/160936152-6cb3873f-d992-4c0f-8fb2-0b7e58ae3ae3.png)
 
 > Supplementary data protocol mentioned in the picture is an additional form made by our team to address missing data in Slovenian protocols that are necessary for Utstein 2015 protocol.
 
@@ -12,7 +12,11 @@ In Slovenia we have protocols that are required by [law](http://www.pisrs.si/Pis
 
 # Population data
 
-Population data used for the script (_vstavi ko bo narejeno_) is pulled from [Republic of Slovenia Statistical office](https://pxweb.stat.si/SiStat/en).
+Population data used for the script `population.py` which can be found [here](https://github.com/SterArcher/OHCA-registry-Slovenia/blob/e34b260647b19dd2d5c68324615c9c707df09460/data/Serving_population/population.py) is pulled from [Republic of Slovenia Statistical office](https://pxweb.stat.si/SiStat/en). 
+
+We obtained a list of all Emergency Medical Services across the country and which regions they cover. At the same time we created a list of all regions, their area and their population. With this we created a list of the EMS, what area they cover and how big is the population being served which is an important part of Utstein protocol. 
+
+This list will be updated automatically twice a year according to the changes in the Statistical Office.
 
 # Lifepak15® data
 
