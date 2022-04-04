@@ -26,6 +26,8 @@ Download center can be found [here](https://download.lifenetsystems.com/).
 
 Good news is that the same files also come from other Physio Control products. It is probably possible to also extract data from the same brand AEDs.
 
+Bad news is that license for reading the encrypted file is expensive, requires yearly subscription and quality check of the software using it by the developer.
+
 Data is after download managed by [CODE-STAT®](https://www.strykeremergencycare.com/products/data-solutions/code-stat/) software
 What can be machine-read is yet to be determined.
 
