@@ -18,6 +18,13 @@ We obtained a list of all Emergency Medical Services across the country and whic
 
 This list will be updated automatically twice a year according to the changes in the Statistical Office.
 
+# Data quality
+## Time stamps
+
+Slovenian system does not sync clocks on the devices used to report time. This translates to calculated times error which causes inaccuracies, for example response times, time to first shock, etc.
+
+This could be fixed in the future by using a purpose built time server or hardware to always tell the exact time.
+
 # Lifepak15® data
 
 EMS service of Maribor uses Lifepak15® to monitor patients. The data is stored in two ways, as a .png (for ECGs) and .pco (Physio case object file). The data transfer can be achieved with [DT Express](https://americanaed.com/wp-content/uploads/Accessing-Post-Event-Data.pdf) software, which transfers the files. 
