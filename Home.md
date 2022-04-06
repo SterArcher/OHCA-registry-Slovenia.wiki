@@ -19,7 +19,7 @@ Students:
 * Eva Poljanšek
 * Urša Keše
 * Domen Kulovec
-* Gašper Tomič
+* Gašper Tomšič
 * Gašper Šircelj
 
 # Funding
