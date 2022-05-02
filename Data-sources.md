@@ -38,6 +38,10 @@ Bad news is that license for reading the encrypted file is expensive, requires y
 Data is after download managed by [CODE-STAT®](https://www.strykeremergencycare.com/products/data-solutions/code-stat/) software
 What can be machine-read is yet to be determined.
 
+# Example data
+
+At the beginning we worked with made up cases that were generated randomly with the file `examples.py` available [here](https://github.com/SterArcher/OHCA-registry-Slovenia/blob/api-dev/ohca/examples.py) which is based on the specifications in this [utstein.specs.json](https://github.com/SterArcher/OHCA-registry-Slovenia/blob/main/database/specs/utstein.values.en.json) file. The values for the example cases were chosen from the possible values uniformly at random with the help of phyton's random module. This of course does not represent the actual distibution of values and so these example cases can only be used to test the database and its functionality.
+
 # List of EMS services in Slovenia
 
 | **EMS team**                         | **Is part of SiOHCA registry** |
