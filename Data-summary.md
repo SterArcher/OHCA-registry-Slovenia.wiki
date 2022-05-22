@@ -1,7 +1,7 @@
 <!-- Abbrevations used:
 * CA - cardiac arrest -->
 
-We created a script for exporting summarized data for all the Systems included in our database. The script follows the Utstein reporting table and counts the number of cases with specific attributes. The script consists of `django queries` - each query calculates or counts one field in the table. 
+We created a script for exporting summarized data for all the Systems included in our database. The script follows the Utstein 2015 template table and counts the number of cases with specific attributes. The script consists of `django queries` - each query calculates or counts one field in the table. 
 
 Below we explain for each field:
 * description of query: which cases the query is counting or what it is calculating
