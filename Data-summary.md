@@ -11,13 +11,13 @@ Below we explain for each field:
 
 Name of the variable | Description of query | Values from database that were included | Type of returned value 
 --- | --- | --- | --
-Response time (90-th percentile) | calculates the 90-th percentile of all response times assuming normal distribution of times | where `responseTime` is not equal to `null` or `not administered` | currently: `float` - will change it to more readable `string` format `mm:ss`
-Dispatcher ID CA - Yes | counts the number of cases where dispatcher identified CA | where `dispIdentifiedCA` is equal to `True` | `integer`
-Dispatcher ID CA - No | counts the number of cases where dispatcher didn't identifiy CA | where `dispIdentifiedCA` is equal to `False` | `integer`
-Dispatcher ID CA - unknown | counts the number of cases where it is unknow if dispatcher identified CA | where `dispIdentifiedCA` is equal to `Unknown` or `Not recorded`| `integer`
-Dispatcher CPR - Yes | counts the number of cases where dispatcher provided CPR instructions | where `dispProvidedCPRinst` is equal to `True` | `integer`
-Dispatcher CPR - No | counts the number of cases where dispatcher didn't provide CPR instructions | where `dispProvidedCPRinst` is equal to `False` | `integer`
-Dispatcher CPR - unknown | counts the number of cases where it is unknown if dispatcher provided CPR instructions | where `dispProvidedCPRinst` is equal to `Unknown` or `Not recorded` | `integer`
+Response time (90-th percentile) | calculates the 90-th percentile of all response times assuming normal distribution of times | where `responseTime` is not equal to `null` or `not administered` |  `string` format `minutes:seconds`
+Dispatcher identified CA | counts the number of cases where dispatcher identified CA | where `dispIdentifiedCA` is equal to `True` | `integer`
+Dispatcher didn't identify CA | counts the number of cases where dispatcher didn't identifiy CA | where `dispIdentifiedCA` is equal to `False` | `integer`
+It is unknown if dispatcher identified CA | counts the number of cases where it is unknow if dispatcher identified CA | where `dispIdentifiedCA` is equal to `Unknown` or `Not recorded`| `integer`
+Dispatcher provided CPR instructions | counts the number of cases where dispatcher provided CPR instructions | where `dispProvidedCPRinst` is equal to `True` | `integer`
+Dispatcher didn't provide CPR instructions | counts the number of cases where dispatcher didn't provide CPR instructions | where `dispProvidedCPRinst` is equal to `False` | `integer`
+It is unknown if dispatcher provided CPR instructions | counts the number of cases where it is unknown if dispatcher provided CPR instructions | where `dispProvidedCPRinst` is equal to `Unknown` or `Not recorded` | `integer`
 Total population served | sums the number of people living in region covered by EMS over all Systems | where `population` is not `null` | `integer`
 Total number of cases | sums the number of cases attended by EMS over all Systems | where `attendedCAs` is not `null` | `integer`
 Resuscitation not attempted | number of cases where resuscitation was not attempted | where `attemptedResusc` is not `null` | `integer`
@@ -25,8 +25,7 @@ DNAR | number of cases where DNAR order was in place | where `casesDNR` is not `
 Obviously dead | counts the number of cases where the patient was obviously dead | where `deadOnArrival` is equal to `True` | `integer`
 Signs of life | counts the number of cases where signs of life were present | sums the number of `casesFutile` and `casesCirculation` over all Systems | `integer`
 Resuscitation attempted | counts the number of cases where resuscitation was attempted | sums the number of cases where resuscitation was attempted over all Systems | `integer` 
-VF | counts the number of cases where VF was present | where `firstMonitoredRhy` equals to `Pulseless VT` | `integer`
-VT | counts the number of cases where VT was present | where `firstMonitoredRhy` equals to `VT` | `integer` 
+VT | counts the number of cases where VT was present | where `firstMonitoredRhy` equals to `VT` or `pulseless VT` | `integer` 
 PEA | counts the number of cases where PEA was present | where `firstMonitoredRhy` equals to `PEA` | `integer`
 Asystole | counts the number of cases where asystole was present | where `firstMonitoredRhy` equals to `Asystole` | `integer` 
 Bradycardia | counts the number of cases where bradycardia was present | where `firstMonitoredRhy` equals to `Bradycardia` | `integer`
@@ -36,7 +35,7 @@ First monitored rhytm not recorded | counts the number of cases where first moni
 First monitored rhytm unknown | counts the number of cases where first monitored rhytm is unknown | where `firstMonitoredRhy` equals to `Unknown` | `integer`
 Location - home | counts the number of cases that happened at home | where `location` equals to `Home/residence`  | `integer` 
 Location - work | counts the number of cases that happened at work | where `location` equals to `Industrial/workplace` | `integer` 
-Location - rec | counts the number of cases that happened at recreation | where `location` equals to `Sports/recreation event`  | `integer` 
+Location - recreation | counts the number of cases that happened at recreation | where `location` equals to `Sports/recreation event`  | `integer` 
 Location - public | counts the number of cases that happened in a public building | where `location` equals to `Public building`  | `integer`
 Location - educ | counts the number of cases that happened at an educational institution | where `location` equals to `Educational institution` | `integer` 
 Location - nursing | counts the number of cases that happened at a nursing home | where `location` equals to `Assited living/nursing home`  | `integer` 
@@ -48,13 +47,13 @@ Standrad deviation | calculates the standard deviation of age of all patients in
 Age unknown | counts the number of cases where age is unknown | where `age` is equal to `null` | `integer` 
 Males | counts the number of cases where gender is male| where `gender` is equal to `Male` | `integer` 
 Females | counts the number of cases where gender is male| where `gender` is equal to `Female` | `integer` 
-Gender unknwon | counts the number of cases where gender is male| where `gender` is equal to `Unknown` or `Not recorded` | `integer` 
+Gender unknown | counts the number of cases where gender is male| where `gender` is equal to `Unknown` or `Not recorded` | `integer` 
 Bystander | counts the number of cases where bystanders were present | where `witnesses` is equal to `Bystander` or `Bystander & EMS` | `integer` 
 EMS | counts the number of cases where EMS were present | where `witnesses` is equal to `EMS` or `Bystander & EMS`  | `integer` 
 Unwitnessed | counts the number of cases where there were no witnesses | where `witnesses` is equal to `None` | `integer` 
 Witnessed unknown | counts the number of cases where the presence of witnesses is unknown | where `witnesses` is equal to `Unknown` or `Not recorded` | `integer` 
-No bCPR | counts the number of cases where bystanders did not respond with CPR | where `bystanderResponse` is equal to `No bystander CPR` | `integer` 
-bCPR | counts the number of cases where bystanders responded with CPR | where `bystanderResponse` is equal to `Bystander CPR (Compression only)` or `Bystander CPR (Compression and ventilation)`  | `integer` 
+No bystander CPR | counts the number of cases where bystanders did not respond with CPR | where `bystanderResponse` is equal to `No bystander CPR` | `integer` 
+Bystander CPR | counts the number of cases where bystanders responded with CPR | where `bystanderResponse` is equal to `Bystander CPR (Compression only)` or `Bystander CPR (Compression and ventilation)`  | `integer` 
 CC Only | counts the number of cases where bystanders responded with chest compressions | where `bystanderResponse` is equal to `Bystander CPR (Compression only)` | `integer` 
 CC/vent | counts the number of cases where bystanders responded with chest compressions and ventilation | where `bystanderResponse` is equal to `Bystander CPR  (Compression & ventilation)`  | `integer` 
 Bystander CPR unknown | counts the number of cases where bystander response is unknown | where `bystanderResponse` is equal to `Unknown` or `Not recorded` | `integer` 
@@ -75,11 +74,13 @@ EMS Targeted Temp Control - not indicated, done | counts the number of cases whe
 EMS Targeted Temp Control - unknown | counts the number of cases where it is unknown if TTM was indicated or done | where `ttm` is equal to `Unknown` or `Not recorded` | `integer` 
 Drugs given | counts the number of cases where drugs were given to the patient | where `drugs` is not equal to `Unknown` or `Not recorded` | `integer` 
 Reperfusion attempted | counts the number of cases where reperfusion was attempted | where `reperfusionAttempt` is not equal to `Unknown` or `Not recorded` | `integer` 
-Hospital Targeted Temp Control - indicated, done | counts the number of cases where TTM was indicated and done | where `ttm` is equal to `Intra-arrest` or `Post-ROSC prehospital` or `Post-ROSC in-hospital` | `integer`    
-Hospital Targeted Temp Control - indicated, not done | counts the number of cases where TTM was indicated but not done | where `ttm` is equal to `TTM indicated but not performed` | `integer`   
-Hospital Targeted Temp Control - not indicated, done | counts the number of cases where TTM was not indicated and not done | where `ttm` is equal to `TTM not indicated` | `integer`    
-Hospital Targeted Temp Control - unknown | counts the number of cases where it is unknown if TTM was indicated or done | where `ttm` is equal to `Unknown` or `Not recorded` | `integer` 
 Organ donation | counts the number of cases where patient was an organ donor | where `organDonation` is equal to `Donor` | `integer` 
+
+In the following table only cases where resucitation was attempted are considered. This means that only cases where bystanders attempted CPR (compression or ventilation), used AED (delivered shock or not) or if any mechanical CPR was done. In terms of values from database this means that cases included were cases where `bystanderResponse` is equal to `CPR (Compression only)` or `CPR (Compression and ventilation)`, `bystanderAED` is equal to `AED used, shock not delivered` or `AED used, shock delivered` and `mechanicalCPR` is equal to `Mechanical compression-decompression device`, `Load-distributing band` or `Other mechanical device`. Additional values from database that were included are explained below.
+
+
+Name of the variable | Description of query | Values from database that were included | Type of returned value 
+--- | --- | --- | --
 EMS witness included - rosc | counts the number of cases where EMS were included and ROSC was achieved | where `witnesses` is equal to `EMS` or `Bystander & EMS` and `rosc` is equal to `True` | `integer` 
 EMS witness included - rosc unknown | counts the number of cases where EMS were included and the achievement of ROSC is unknown | where `witnesses` is equal to `EMS` or `Bystander & EMS` and `rosc` is equal to `Unknown` or `Not recorded` | `integer` 
 EMS witness included - survived event | counts the number of cases where EMS were included and the patient survived the event | where `witnesses` is equal to `EMS` or `Bystander & EMS` and `survivalStatus` is equal to `True` | `integer` 
