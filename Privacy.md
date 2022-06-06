@@ -29,5 +29,5 @@ Data is stored indefinitely, with vital indication
 For more information [please see this webpage](https://www.i-scoop.eu/gdpr/data-subject-rights-gdpr/).
 # Ethical review board (ERB)
 
-Our database project is currently under review with [Komisija Republike Slovenije za medicinsko etiko](https://www.gov.si/en/registries/working-bodies/komisija-rs-za-medicinsko-etiko/), untill our request is approved real data won't be processed.
+Our database project is **APPROVED** by [Komisija Republike Slovenije za medicinsko etiko](https://www.gov.si/en/registries/working-bodies/komisija-rs-za-medicinsko-etiko/). Reference number 0120-153/2022/3.
 
