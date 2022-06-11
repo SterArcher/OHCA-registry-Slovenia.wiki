@@ -4,7 +4,7 @@
 This is an interdisciplinary student project. It is run by University of Maribor Faculty of medicine. Our goal is to develop an open-source software to help track and analyse Out of Hospital Cardiac Arrest (OHCA).
 
 ## The types of processed personal data
-We process data already gathered by EMS as stated in the [EMS rules from 2015](https://www.uradni-list.si/1/objava.jsp?sop=2015-01-3193). We also gather additional data required to meet the [Utstein 2015 standard](https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000000144).
+We process data already gathered by EMS as stated in the [EMS rules from 2015](https://www.uradni-list.si/1/objava.jsp?sop=2015-01-3193). We also gather additional data required to meet the [Utstein 2015 standard](https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000000144) and EuReCa 3 standard. 
 
 ## Lawful basis for processing personal data
 We gather and use data with vital interest. Processing activity that could be required to save someone’s life. With our data gathering we can improve outcomes of patients having OHCA in Slovenia and Europe.
