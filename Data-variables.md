@@ -1,6 +1,8 @@
 Here you can find in depth description of variables used in a human-friendly format.
 
-# Variables necessary for operations.
+# Variables necessary for operations
+
+## Intervention ID
 
 `InterventionID` is a string used for creating unique IDs case by case. Length is 12 characters. It comprises of elements described bellow.
 
