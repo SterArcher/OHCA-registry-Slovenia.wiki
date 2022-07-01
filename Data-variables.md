@@ -1,5 +1,18 @@
 Here you can find in depth description of variables used in a human-friendly format.
 
+# Variables necessary for operations.
+
+`InterventionID` is a string used for creating unique IDs case by case. Length is 12 characters. It comprises of elements described bellow.
+
+| character place | meaning                         | values                                                      |
+|-----------------|---------------------------------|-------------------------------------------------------------|
+| 0-1             | dispatch centre                 | 01 - Ljubljana, 02 - Maribor                                |
+| 2-3             | year                            | last two numbers of the year                                |
+| 4-5             | month                           | number of month                                             |
+| 6-7             | day                             | number of day                                               |
+| 8-11            | sequence number of intervention | number of intervention for that day, starts with 0 each day |
+
+
 # Utstein 2015
 
 |           DATA ELEMENT DOMAINS          | Element (EN)                                                                         | Element (SLO)                                                                                | Možni odgovori (EN)                                                                                                                                                                                                                                                                                                                                               | Možni odgovori (SLO)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
