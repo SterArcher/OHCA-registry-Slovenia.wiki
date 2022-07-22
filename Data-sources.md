@@ -18,6 +18,30 @@ We obtained a list of all Emergency Medical Services across the country and whic
 
 This list will be updated automatically twice a year according to the changes in the Statistical Office.
 
+# Data from dispatch service of Slovenia 
+
+Variables
+
+| **variable**         | **opis**                                                                                                                     | **Status DSZ**  | **opomba**                      | **ime v csv**                   |
+|----------------------|------------------------------------------------------------------------------------------------------------------------------|-----------------|---------------------------------|---------------------------------|
+| ID intervencije      | ID Intervencije                                                                                                              | imamo           |                                 | [ID_Prevoza]                    |
+|                      |                                                                                                                              |                 | Doda se ID osnovne intervencije | [ID_Osnovnega_prevoza]          |
+| ReaTime              | Čas srčnega zastoja                                                                                                          | nimamo          | vsebinski podatek               | [Opis_dogodka]/[Narocila_ekipe] |
+| Time112              | Čas sprejema klica v dispečerski center/NMP (dvig telefona)                                                                  | Imamo           |                                 | [Dvig]                          |
+| TeleCPR              | Ali je dispečer/NMP dal navodila po telefonu za oživljanje?                                                                  | imamo           |                                 | [Zacetek_TPO]                   |
+| TimeTCPR             | Čas, ko je dispečer/NMP dal navodila po telefonu za oživljanje?                                                              | imamo           |                                 | [Zacetek_TPO]                   |
+| ReaWitnes            | Ali se je srčni zastoj zgodil vpričo očividcev                                                                               | nimamo          | vsebinski podatek               | [Opis_dogodka]/[Narocila_ekipe] |
+| CPRbystander3Time    | Čas, ko je pričel očividec z oživljanjem (TPO)                                                                               | nimamo          | vsebinski podatek               | [Opis_dogodka]/[Narocila_ekipe] |
+| HelperCPR            | Ali je DCZ/NMP poslal osebo (ki bi lahko nudila pomoč/oživljanje) na kraj srčnega zastoja                                    | imamo           |                                 | [Aktivacija_PP]                 |
+| HelperWho            | Katero osebo je DCZ/NMP poslal  (ki bi lahko nudila pomoč/oživljanje) na kraj srčnega zastoja                                | Pri nas vedno 3 |                                 |                                 |
+| CPRhelper3Time       | Čas, ko je pričela oseba, ki jo je DCZ/NMP poslal na kraj zastoja (ki bi lahko nudila pomoč/oživljanje), z oživljanjem (TPO) | nimamo          | vsebinski podatek               | [Opis_dogodka]/[Narocila_ekipe] |
+| TimeScene            | Čas prihoda NMP na kraj dogodka                                                                                              | imamo           |                                 | [Na_kraju_dogodka]              |
+| AEDConn              | Uporaba AED s strani očividca - AED priključen pred prihodom NMP?                                                            | imamo           |                                 | [Na_kraju_AED]                  |
+| AEDShock             | Ali je AED izvedel defibrilacijo pred prihodom NMP?                                                                          | Imamo           |                                 | [Zacetek_AED]                   |
+| Def1Time             | Čas prve defibrilacije                                                                                                       | Imamo           |                                 | [Zacetek_AED]                   |
+| LeftScene5Time       | Čas odhoda iz kraja dogodka/zastoja?                                                                                         | imamo           |                                 | [S_kraja_dogodka]               |
+| HospitalArrival6Time | Čas prihoda v bolnišnico?                                                                                                    | imamo           |                                 | [Na_cilju]                      |
+
 # Data quality
 ## Time stamps
 
